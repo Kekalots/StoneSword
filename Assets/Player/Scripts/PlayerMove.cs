@@ -52,6 +52,7 @@ public class PlayerMove : MonoBehaviour
 
     private void Jump()
     {
+        if (PauseManager.IsPaused) return;
         if (isGround && Input.GetKeyDown(KeyCode.Space))
         {
             rb.AddForce(Vector2.up * 900 * jumpForce);

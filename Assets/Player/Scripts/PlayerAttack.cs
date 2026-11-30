@@ -15,6 +15,7 @@ public class PlayerAttack : MonoBehaviour
     }
     void Update()
     {
+        if (PauseManager.IsPaused) return;
         if(Input.GetKeyDown(KeyCode.J)&&isAttackingLock==false)
         {
             isAttackingLock = true;
